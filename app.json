@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "Forge Approvals",
+    "slug": "forge-approvals-mobile",
+    "scheme": "forgeapprovals",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "plugins": [
+      "expo-router",
+      "expo-secure-store"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.portfolio.forgeapprovals"
+    },
+    "android": {
+      "package": "com.portfolio.forgeapprovals"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static"
+    }
+  }
+}
